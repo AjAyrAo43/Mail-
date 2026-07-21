@@ -53,7 +53,7 @@ default_message = st.text_area(
     "Message",
     height=320,
     value=(
-        "Dear {{Name}},\n\n"
+        "Dear Sir/Ma'am,\n\n"
         "Greetings of the day.\n\n"
         "On behalf of the Training & Placement Cell, IIIT Lucknow, we extend a warm invitation to your esteemed organization to participate in our Placement Drive.\n\n"
         "It was a pleasure speaking with you today. We are delighted to formally extend this invitation and look forward to the opportunity of welcoming your organization to our campus recruitment process.\n\n"
