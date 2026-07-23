@@ -104,7 +104,7 @@ default_message = st.text_area(
 # ---------------------------------------------------------
 _DEFAULT_FILES = [
     ("JAF IIIT Lucknow (1).docx", "JAF IIIT Lucknow (1).docx"),
-    ("1784467195400.pdf",         "1784467195400.pdf"),
+    ("placement brochure.pdf",    "placement brochure.pdf"),
 ]
 
 class _FileObj:
